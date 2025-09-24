@@ -1,103 +1,62 @@
-import Image from "next/image";
+'use client';
+import React from 'react';
 
-export default function Home() {
+const HomePage = () => {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <main className="min-h-screen bg-white text-gray-900 px-6 py-12">
+      {/* Hero Section */}
+      <section className="max-w-5xl mx-auto text-center">
+        <h1 className="text-4xl md:text-5xl font-extrabold text-amber-700 mb-4">
+          Welcome to Timeless Watches ⌚
+        </h1>
+        <p className="text-lg md:text-xl mb-6">
+          Where precision meets elegance. Discover luxury, style, and craftsmanship in every watch.
+        </p>
+        <p className="text-base md:text-lg text-gray-700">
+          At Timeless Watches, we offer a curated selection of premium wristwatches for men and women. Whether you're seeking a modern digital design or a classic mechanical masterpiece, our collection has something to suit every taste.
+        </p>
+      </section>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* Featured Watches */}
+      <section className="mt-16 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-semibold text-center text-amber-600 mb-8">
+          Featured Watches
+        </h2>
+        <div className="grid md:grid-cols-3 gap-8">
+          <div className="bg-gray-100 rounded-xl p-6 shadow hover:shadow-lg transition duration-300">
+            <h3 className="text-xl font-bold mb-2">Classic Leather</h3>
+            <p className="text-gray-700 text-sm">
+              Elegant analog watch with genuine leather strap and minimal design.
+            </p>
+          </div>
+
+          <div className="bg-gray-100 rounded-xl p-6 shadow hover:shadow-lg transition duration-300">
+            <h3 className="text-xl font-bold mb-2">SmartTime Pro</h3>
+            <p className="text-gray-700 text-sm">
+              Feature-rich smart watch with health tracking, Bluetooth, and customizable faces.
+            </p>
+          </div>
+
+          <div className="bg-gray-100 rounded-xl p-6 shadow hover:shadow-lg transition duration-300">
+            <h3 className="text-xl font-bold mb-2">Luxury Gold Edition</h3>
+            <p className="text-gray-700 text-sm">
+              Premium stainless steel build with gold finish and sapphire crystal glass.
+            </p>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </section>
+
+      {/* About Section */}
+      <section className="mt-20 max-w-4xl mx-auto text-center">
+        <h2 className="text-3xl font-semibold mb-4 text-amber-700">
+          About Timeless Watches
+        </h2>
+        <p className="text-gray-700 text-base md:text-lg">
+          Founded in 2010, Timeless Watches has grown into a trusted name in luxury timepieces. We are passionate about precision and design. Each watch we offer is carefully selected for its quality, craftsmanship, and lasting beauty. With a dedication to customer satisfaction, we provide exceptional service and authentic products to watch lovers everywhere.
+        </p>
+      </section>
+    </main>
   );
-}
+};
+
+export default HomePage;
